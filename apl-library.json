@@ -3,7 +3,7 @@
  "package": "jinja_partials",
  "version": "1.0.0",
  "title": "مكتبة jinja_partials للغة APL",
- "description": "مكتبة jinja_partials للغة APL. كلمات عربية للغة APL تلف حزمة jinja_partials.",
+ "description": "إعادة استخدام القوالب الجزئية في Jinja بأسماء عربية: الامتداد ودالة العرض.",
  "entry": "jinja_partials_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
