@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة jinja_partials للغة APL
 
 مكتبة jinja_partials للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jinja_partials`.
